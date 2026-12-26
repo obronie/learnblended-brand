@@ -787,3 +787,20 @@ All interactive SCORM 2004 (4th Edition) packages, software walkthroughs, and Hy
 * **Branch-Neutrality:** Zero `"Learn:Blended"`, `"learnblended.co.za"`, or `"Blending excellence"` inside HyperFrames theory videos, BrainCert 20s promos, SCORM beat audio, or NotebookLM Immersive Audio companions.
 * **No Legal Disclaimers (Law #8):** Zero spoken or on-screen legal disclaimers in any video or audio channel.
 * **Zero Clipped Peaks:** Keep raw peak levels below `-0.5 dB` and music ducked cleanly so speech remains unmistakably clear on phone speakers and cheap earphones.
+
+---
+
+## 14. FACTORY V2.3 MICRO-COURSE SIZING, EDITORIAL & WORKFLOW STANDARDS
+
+* **Content-Volume Lesson Sizing (`1–5` lessons, default `2–5`):** Final Quiz scales cleanly with lesson count (`1→4`, `2→5`, `3→6`, `4→7`, `5→8` Qs, `75%` pass, `≥ 3` distinct BrainCert question types `1–6`, no back-to-back repeats, max 1 True/False). `auditSourceBriefReadiness()` recommends lesson count from claim count, objective groups, and brief word depth.
+* **Strictly 1-Page A4 Reinforcement PDF:** Every micro-course (including 5-lesson courses) compiles onto **1 single A4 page** using a balanced compact grid.
+* **Presenter & Editorial Standards:**
+  * Course & Test Presenter/Instructor is ALWAYS **`Learn Blended`**.
+  * Plain **Grade 7–8 SA English** — use **`Quick Match`** (never `"triage"` in learner copy) and **`Best Practice`** (not `"Audit-Ready Practice"`).
+  * **No scripted "Worked South African Dialogue" blocks** in HTML lectures — use collapsible *Say This, Not That* tap cards instead.
+  * **Balanced Workplace Lens:** Keep labour/policy content 100% legally accurate **and** clearly explain the practical business/operational reason behind employer decisions.
+  * **Zero-JS `branchingCheck` Self-Checks:** Include collapsible 2-step self-checks whenever rules depend on sector, role, or policy (e.g., Bargaining Councils, Sectoral Determinations, precautionary suspension).
+* **Workflow & Platform Safety Guardrails:**
+  * **Monday.com Process Board (`5100111885`):** Auto-import existing briefs at kickoff and auto-sync stage statuses and links at every milestone.
+  * **NotebookLM Naming Rule:** Every new NotebookLM notebook MUST start with **`Micro Course `** followed by the course name.
+  * **BrainCert Safety (`PieterAGY`):** Strictly **Draft-only** (`Catalog = OFF`) — **never** Publish or DELETE.
