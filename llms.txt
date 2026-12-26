@@ -1,8 +1,8 @@
-# LEARN:BLENDED MASTER BRAND KIT V8.2
-**The Complete Omnichannel Visual, Messaging, BrainCert LMS HTML, Print, Office, Coding & Programmatic-Video Governance Manual**  
+# LEARN:BLENDED MASTER BRAND KIT V8.4
+**The Complete Omnichannel Visual, Messaging, BrainCert LMS HTML, Print, Office, Coding, Programmatic-Video & Interactive SCORM Governance Manual**  
 **Tagline:** *"Blending excellence for you!"*  
-**Status:** Ratified (V8.2 — Omnichannel & AI-Optimized Edition) | **Owner:** Learn:Blended (Solo-Operator Authority)  
-**Supersedes:** Brand Kit V8.1, V8.0, V7.0  
+**Status:** Ratified (V8.4 — Omnichannel, Interactive SCORM & Camera Zoom Edition) | **Owner:** Learn:Blended (Solo-Operator Authority)  
+**Supersedes:** Brand Kit V8.3, V8.2, V8.1, V8.0, V7.0  
 **Public Symbol Assets Base URL:** `https://obronie.github.io/learnblended-brand/symbols/` *(Default: `https://<username>.github.io/learnblended-brand/symbols/`)*  
 **Reference Video Render:** `renders/v8-option-a-all-blocks/v8-option-a-morphs.mp4`  
 
@@ -39,7 +39,7 @@ When any AI model (Gemini, Claude, ChatGPT, Antigravity, or Google AI Studio) ge
 7. **The South African Floor-Level Voice Law:** Write in direct, honest South African English (UK/SA spelling: *programme, organisation, labour, practise/practice*) at a **Grade 7–8 reading level**. Address the learner as *"you/your"* using a supportive workplace coach tone, never an academic examiner tone.
 8. **The No Legal Disclaimer Law:** Never insert legal disclaimers (such as *"Training content, not formal legal advice"*) in videos, BrainCert HTML lessons, PowerPoint slides, or printed manuals. The brand maintains authoritative, defensible training content without cluttering learning surfaces with disclaimers.
 9. **The Bold-Prefix / Regular-Body Law:** Never bold an entire sentence inside interactive options (`Option A/B/C`), accordion headers (`Click to Reveal`), numbered process steps, or bullet lists. Always style the **Lead-In Prefix** (`Option A:`, `Step 1:`, `💡 Click to Reveal:`) in **Roboto Bold (`700`)** using **Steel Blue (`#4682B4`)** or **Dark Emerald (`#1E7E34`)**, and style the **sentence following the colon** in **Roboto Regular (`400`)** using **Dark Reading Ink (`#222222`)**.
-10. **The Visual Illustration & Character Law:** Whenever an AI model generates or prompts for illustrations, scenario graphics, or character avatars across BrainCert HTML, PowerPoint, MS Word manuals, or Hyperframes Block D, it MUST enforce the **Learn:Blended 3D Realistic Pixar Aesthetic**: authentic South African workplace diversity, employees dressed in **Emerald Green (`#6DC082`) collared golf shirts and light blue denim jeans**, set in realistic South African work environments (warehouses, receiving bays, retail floors, offices) with subtle **Steel Blue (`#4682B4`) and Emerald Green (`#6DC082`)** architectural and equipment accents.
+10. **The Visual Illustration, Character & 60/40 Safe-Zone Law:** Whenever an AI model generates or prompts for illustrations, scenario graphics, or character avatars across BrainCert HTML, PowerPoint, MS Word manuals, Hyperframes Block D, or Interactive SCORM, it MUST enforce the **Learn:Blended 3D Realistic Pixar Aesthetic**: authentic South African workplace diversity, employees dressed in **Emerald Green (`#6DC082`) collared golf shirts and light blue denim jeans**, set in realistic South African work environments (warehouses, receiving bays, retail floors, offices) with subtle **Steel Blue (`#4682B4`) and Emerald Green (`#6DC082`)** architectural and equipment accents. **60/40 SCORM Safe-Zone Rule:** When generating 16:9 scenes for Pattern 1 Story Split-Stage beats, frame characters inside the **right 60% (or upper 60%) safe zone**, leaving clean workplace background in the opposite 40% zone so the Pure White overlay panel never covers faces.
 
 ---
 
@@ -77,6 +77,10 @@ Every training scenario, case study, and practical drill must reflect authentic 
 | **Mint Ice Tint**| `#EAF6ED` | `234, 246, 237` | `8, 0, 10, 0` | Tint | **`5% K` Screen Tint (`#F4F4F4`)** | Light container fill for Emerald Green callouts & takeaway boxes |
 | **Validation Red**| `#D9534F` | `217, 83, 79` | `10, 82, 75, 1` | PMS 1795 C | **Double `3pt` Border + `[ALERT]` prefix** | Error states, "Wrong Way" contrast boxes, quiz failure feedback |
 | **Red Ice Tint** | `#FDF2F2` | `253, 242, 242` | `0, 8, 6, 0` | Tint | **`4% K` Screen Tint** | Subtle background fill for Validation Red mistake/warning boxes |
+| **Amber Caution** | `#D97706` | `217, 119, 6` | `10, 56, 98, 2` | PMS 1385 C | **Dashed `2pt` Black Border + `[CAUTION]`** | Medium-risk / "Anonymise First" caution borders and badges ONLY (V8.4 — never decorative) |
+| **Amber Text** | `#92400E` | `146, 64, 14` | `28, 74, 100, 26` | PMS 1605 C | **`100% K` Bold (`#000000`)** | Accessible high-contrast amber headings/labels on `#FEF8E7` surfaces (V8.4) |
+| **Amber Ice Tint** | `#FEF8E7` | `254, 248, 231` | `1, 3, 12, 0` | Tint | **`4% K` Screen Tint** | Light container fill for Amber Caution cards and 3-way RAG Quick Sort buttons (V8.4) |
+| **Spotlight Slate** | `rgba(20, 34, 48, 0.55)` | `20, 34, 48 @ 55%` | Digital Only | — | **`35% K` Flat Screen** | Flat dimming mask strictly for SCORM Pattern 2 Guided Screen Coach & HyperFrames zoom demos — never on reading pages (V8.4) |
 
 ### 2.2 Omnichannel Typographic Scale (`Roboto` Only)
 
@@ -482,14 +486,15 @@ Never use floating Word textboxes (they shift and break across pages). Always bu
 
 * **Caption Toggle:** Optional per-slide toggle (active on kinetic/avatar slides; OFF on hero/quote slides to maximize real estate).
 
-### 7.4 Motion & Transitions
-* **Stage Build (0:00):** White card descends from top with an `8px` micro-settle and initial entrance whoosh SFX.
+### 7.4 Motion, Transitions & Audio Routing (V8.3 / V8.4)
+* **Corporate Easing & Stage Build (0:00):** Use `cubic-bezier(0.2, 0, 0, 1)` (`power3.out` in, `power2.in` out, `power2.inOut` morphs, `0%` overshoot, calm `4–7s` micro-beats). White card descends from top with an `8px` micro-settle and locked entrance SFX (`mixkit-air-woosh-1489.wav`, `-18 to -22 LUFS`).
 * **Scene Transitions (Morphs):** The white card **persists continuously** throughout the lesson. Internal panels morph directionally:
   * White content panels enter/exit from top (`y: -15px`).
   * Blue dominant panels enter/exit from bottom (`y: +15px`).
   * Kinetic items fire horizontally (`+40px` right, scale `1.1`, Emerald `#6DC082` fire).
-  * Inter-scene morphs are silent (no whooshes, no BGM).
-* **Stage Close:** Lesson ends cleanly on **Block A (Consequence Payoff & Hand-off to Quiz)** with a final exit whoosh SFX (no legal disclaimers).
+  * Routine inter-scene morphs are silent; `mixkit-arrow-whoosh-1491.wav` (`-14 to -16 dB`) fires on max 1–2 major pivots only (e.g., Segment 6 Diagram or Segment 7 Replay). **Zero BGM** inside HyperFrames theory videos.
+* **Stage Close:** Lesson ends cleanly on **Block A (Consequence Payoff & Hand-off to Quiz)** with `mixkit-air-woosh-1489.wav` exit SFX (zero legal disclaimers).
+* **Other Video & Audio Channels:** See **Section 13** for the 3-Variant Promo Video spec, SCORM 2004 Beat Audio, and the NotebookLM Immersive Audio Companion Playbook (`Sunshine Morning.mp3`).
 
 ### 7.5 The Mandatory 8-Segment Pedagogical Lesson Arc & Slide Blocks Catalog
 
@@ -575,21 +580,40 @@ The background environment must feel like a real, tidy South African SME workpla
 * **Emerald Green (`#6DC082`) & Soft Ice Blue (`#D5E3EF`) Accents:** Safety signage headers, storage bins, directional arrows, or sunlit wall panels.
 * **South African Environmental Anchors:** Standard wooden CHEP-style pallets, brown corrugated cartons, roller-shutter receiving doors, South African 3-pin plugs/equipment, and local signage in UK/SA English.
 
-### 9.4 Recurring Instructional Character Cast (Consistent Persona Reference)
-When generating multi-part courses or Hyperframes Block D avatar scenes, maintain continuity using the established Learn:Blended cast:
-* **Siya:** Friendly Black South African male warehouse/receiving clerk (early 30s, short neat fade, warm confident expression, wearing the Emerald Green golf shirt and light blue jeans).
-* **Tumi:** Approachable Black South African female operations/inventory coordinator (late 20s, braided hair tied back neatly, holding clipboard/scanner, Emerald Green golf shirt and light blue jeans).
-* **Lauren:** Organised Coloured South African female HR / admin / retail supervisor (30s, shoulder-length dark wavy hair, warm coach demeanour, Emerald Green golf shirt and light blue jeans).
-* **Sipho:** Experienced Black South African male forklift/dispatch team leader (40s, short beard with a touch of grey, calm mentor presence, Emerald Green golf shirt and light blue jeans).
-* **Gail:** Practical White South African female office/procurement administrator (40s, glasses, friendly professional smile, Emerald Green golf shirt and light blue jeans).
-* **Lerato:** Energetic young Black South African female junior store person / learner (early 20s, curious engaged expression, Emerald Green golf shirt and light blue jeans).
-* **Thabo:** Detail-oriented Black South African male dispatch & receiving clerk (late 20s, inspecting stock labels carefully, Emerald Green golf shirt and light blue jeans).
+### 9.4 Recurring Instructional Character Cast & Google Gemini TTS Voices (SSOT V8.2.3)
+When generating multi-part courses, Hyperframes Block D avatar scenes, or audio narration, maintain strict continuity using the finalized **13-character Google TTS-proof cast** and their **13 unique Google Gemini TTS voices** (legacy Hume AI, HeyGen, Speechma, and Pipio voices, as well as old names `Sipho`, `Thabo`, `Zanele`, `Kagiso`, `Fatima`, `Johan`, are retired).
+
+* **Master SSOT Google Doc:** [Learn:Blended — Brand & Workflow SSOT (V8.2.4)](https://docs.google.com/document/d/1ItVHtyUDcFL0bzZHrynrxVQIcnuuOcMKs5HZzqycb_I/edit)
+* **Master Character Sheets Folder (Google Drive):** [Brand Assets / 06 - Characters (24 Sheets, 13/13 Uniform)](https://drive.google.com/drive/folders/10kIUJcC1ehEiOzWJsyN2wcC3urzZ_40W)
+* **Standardized Tumi & Gail Turnarounds (Separate Folder):** [Standardized Turnarounds (Tumi & Gail)](https://drive.google.com/drive/folders/1g0S0O7KXu1QVBuTVSU4RSn-oqJ6lg09B)
+
+| # | Name | Demographic | Age / Sex & Role | Google Gemini TTS Voice | Google Drive Model Sheets |
+|---|---|---|---|---|---|
+| **1** | **Mandla** | Black SA (African) | 40s M — Forklift / Dispatch Team Lead & Mentor | **`Orus`** *(Firm, grounded, calm mentor authority)* | [Turnaround Sheet](https://drive.google.com/file/d/1RaOSwoHc1A5WXw_U3lkh2dk4u4IM17E8/view) \| [Model Sheet](https://drive.google.com/file/d/1COhx7Axbe1aipOUUIxEm_DIFRnaz0BS9/view) |
+| **2** | **Siya** | Black SA (African) | 30s M — Warehouse / Receiving Manager & Safety Lead | **`Alnilam`** *(Firm, steady operational leadership)* | [Turnaround Sheet](https://drive.google.com/file/d/1AHx4_JR-H0UEUC9eJp6j_vwXclaEs8iD/view) \| [Model Sheet](https://drive.google.com/file/d/13uvAr7mTFmw2w0YH7cLmTEPTAwIrj3mT/view) |
+| **3** | **Lunga** | Black SA (African) | 22–25 M — Frontline Cashier / Junior Floor Staff | **`Achird`** *(Friendly, approachable, youthful energy)* | [Turnaround Sheet](https://drive.google.com/file/d/120VbJIGyqcgYAoh7Oji4zGlgySWT9e-3/view) \| [Model Sheet](https://drive.google.com/file/d/1KH3iXzMp1rXI9D3W_wYIUBV6lJeT7ZMo/view) |
+| **4** | **Tumi** | Black SA (African) | Late 20s F — Inventory & Operations Controller | **`Erinome`** *(Clear, balanced, articulate coordinator)* | [Turnaround Sheet (Standardized)](https://drive.google.com/file/d/1sc1nLl9NFUABad3Tc1wdj6hqI7sTwKSC/view) \| [Character Reference (Original)](https://drive.google.com/file/d/1c9AxZZcbdMXBzDvwUBkzrWCLQ0MOMpb4/view) |
+| **5** | **Lerato** | Black SA (African) | 24 F — Customer Support & Cash Office Audit | **`Leda`** *(Youthful, energetic, engaged)* | [Turnaround Sheet](https://drive.google.com/file/d/17HWSl4SgSITcm3JWMK3DLYSNqhZZ3_3t/view) \| [Model Sheet](https://drive.google.com/file/d/1p2UBlkG9fLoLLddIzyKcohm_Bqeo9Kma/view) |
+| **6** | **Priya** | Indian SA | 31 F — Customer Service & Dispute Lead (CPA / Returns) | **`Sulafat`** *(Warm, empathetic de-escalation tone)* | [Turnaround Sheet](https://drive.google.com/file/d/1DueqjTnVYS3AdVOcc6tGxUHZcfWpFrp8/view) |
+| **7** | **Gail** | Coloured English | 20s F — Frontline Retail / EUC & Admin Associate | **`Laomedeia`** *(Upbeat, bright, relatable frontline energy)* | [Turnaround Sheet (Standardized)](https://drive.google.com/file/d/1Hh1KhG1gJmThfGLMXDEyoTCtkePuQhMX/view) \| [Character Sheet (Original)](https://drive.google.com/file/d/1-XKWwnHEIczNHDXJtwMx8NEXTzef1dG7/view) \| [Full Body](https://drive.google.com/file/d/16E_WPJuNH1SQ_xxTm7Lswy2hBz0fd6oD/view) \| [Half Body](https://drive.google.com/file/d/1T0gTRDzafdrbJ8_-KMdOPXGxxeEZZjZO/view) \| [Head](https://drive.google.com/file/d/1EO_k5xLBmA3Bzq0uUOknhMMxDpU7QGPz/view) \| [Side View](https://drive.google.com/file/d/1heRKSUIcAoELfLNzI76s4fK5Sj7Yuryk/view) |
+| **8** | **Lauren** | Coloured English | Mid-30s F — HR & Operations Supervisor | **`Despina`** *(Smooth, composed, authoritative coach)* | [Turnaround Sheet](https://drive.google.com/file/d/1aI7Ff6WdikgrWq3o0N7kqCxo-yRGQSFK/view) |
+| **9** | **Jessica** | Coloured English | 45 F — Senior Floor Coordinator / Retail Lead | **`Gacrux`** *(Mature, steady, experienced presence)* | [Turnaround Sheet](https://drive.google.com/file/d/1LVERLz19aAZBH9qK7yfqk7XPP3CS79Wd/view) |
+| **10** | **Jonathan** | Coloured English | 28 M — Store / Receiving Supervisor | **`Iapetus`** *(Clear, direct, structured communicator)* | [Turnaround Sheet](https://drive.google.com/file/d/1XrgL2aHDJD5K8mtL0wMUdioBZNQ-68Od/view) |
+| **11** | **Ricardo** | Coloured Afrikaans | 35 M — Shift Supervisor / Logistics & Floor Ops | **`Algieba`** *(Smooth, confident floor supervisor)* | [Turnaround Sheet](https://drive.google.com/file/d/1YYUcWYvk2DcWGp9VbRhTpJkLxhiBZtXu/view) |
+| **12** | **Willem** | Afrikaner | 52 M — Store / Operations Manager | **`Sadaltager`** *(Knowledgeable, seasoned senior manager)* | [Turnaround Sheet](https://drive.google.com/file/d/1cdslbBkJTHnyouuC-VtV1TldLdptILXd/view) \| [Model Sheet](https://drive.google.com/file/d/1ufFc9LYJDO0lgPUmivY4EWJC2kDnrsHK/view) |
+| **13** | **Susan** | Afrikaner | 40s F — Office & Procurement Administrator | **`Callirrhoe`** *(Easy-going, practical, warm conversationalist)* | [Turnaround Sheet](https://drive.google.com/file/d/1oopZ2LlRjoUNVIJ1GZ_k6wVSZRBLOcWG/view) |
+
+**4 MicroCourses Faculty Hosts (Reserved Google Gemini TTS Voices — zero overlap with the 13 scenario characters):**
+* **Nandi** (`Morgan` Classic) → **`Kore`** *(Customer Experience, Service Recovery, Feedback)*
+* **Lethabo** (`Sebastian` Realistic) → **`Puck`** *(Leadership, SOPs, Systems, Time Management — phonetic TTS tip: write `"Letabo"` in audio-only scripts)*
+* **Emma** (`Finley` Realistic) → **`Zephyr`** *(Frontline Communication, Retail Operations)*
+* **Liam** (`Levi` Realistic) → **`Charon`** *(Labour Law: BCEA, LRA, CCMA, Incapacity)*
 
 ### 9.5 Deterministic AI Image Prompt Formula (Copy-Paste Template for Any Image AI)
 Whenever an AI generates an image prompt for Imagen, Midjourney, DALL-E, or Antigravity, it must construct the prompt using this exact 5-part formula:
 
 > **Master Prompt Template:**  
-> *"Realistic 3D Pixar movie animation style, medium shot of **[Character Description & Diverse South African Team Member(s)]** wearing a crisp **emerald green (`#6DC082`) collared golf shirt and light blue denim jeans**, actively **[Specific Workplace Action / Scenario]** inside a bright, tidy South African **[Workplace Setting: e.g., warehouse receiving bay / retail stockroom / SME office]**. The environment features subtle **steel blue (`#4682B4`)** pallet racking and painted floor lines, with **soft ice blue (`#D5E3EF`)** wall accents and warm natural daylight. Expressive friendly faces, cinematic Pixar lighting, ultra-clean 3D textures, shallow depth of field, 16:9 aspect ratio, no text overlays."*
+> *"Realistic 3D Pixar movie animation style, medium shot of **[Character Description & Diverse South African Team Member(s)]** wearing a crisp **emerald green (`#6DC082`) collared golf shirt and light blue denim jeans**, actively **[Specific Workplace Action / Scenario]** inside a bright, tidy South African **[Workplace Setting: e.g., warehouse receiving bay / retail stockroom / SME office]**. The environment features subtle **steel blue (`#4682B4`)** pallet racking and painted floor lines, with **soft ice blue (`#D5E3EF`)** wall accents and warm natural daylight. Expressive friendly faces, cinematic Pixar lighting, ultra-clean 3D textures, shallow depth of field, 16:9 aspect ratio, no text overlays. **[For SCORM Pattern 1 Split-Stage beats, add:]** Compose character(s) cleanly inside the right 60% (or upper 60%) of the frame, leaving uncluttered workplace background in the left/lower 40% zone for a clean white overlay card."*
 
 ### 9.6 Embedding Generated Images in BrainCert HTML & MS Word (Container Rule)
 Generated scenario images must never float unframed or use drop shadows. Always wrap scenario illustrations inside the **V8.2 Flat Image Frame** (`16px` border-radius, `2px solid #83ADCF` border, optional `#F4F8FB` caption bar):
@@ -609,7 +633,7 @@ Generated scenario images must never float unframed or use drop shadows. Always 
 ## 10. ASSET VERIFICATION & VERSION CONTROL
 * **Video Reference Proof:** `renders/v8-option-a-all-blocks/v8-option-a-morphs.mp4`
 * **Symbol Set Verification:** 12 standardized PNG assets (11 instructional symbols + Brand Monogram: `LMS.png`, `Learner-Guide.png`, `Practical.png`, `Assessment.png`, `Discussion.png`, `Information.png`, `MS-Teams.png`, `Video.png`, `Case-Study.png`, `High-Importance.png`, `Reflect.png`, `LB-Logo.png`).
-* **Change Governance:** This document represents **Brand Kit V8.2**. Any future modifications require formal version incrementation (`V8.3+`) and synchronization to the GitHub Pages `llms.txt` endpoint.
+* **Change Governance:** This document represents **Brand Kit V8.4**. Any future modifications require formal version incrementation (`V8.5+`) and synchronization to the GitHub Pages `llms.txt` endpoint and Master SSOT Google Doc.
 
 ---
 
@@ -639,7 +663,7 @@ Designed for frontline employees and junior supervisors in South African retail,
    * CSS-only interactive widget (BrainCert strips JS). 3 choices: A (Aggressive/Risky), B (Passive/Avoidant), C (Procedural/Correct).
    * **Consequence-First Feedback Law:** Strictly bans "Correct/Incorrect" labels. Opens immediately with the operational and legal consequences of the choice.
 3. **Theory Video / Hyperframe (4m 15s):**
-   * EXACTLY 9 structured segments following Brand Kit V8 blocks: Block D (Avatar hook), Block A/B/F (Belief destabilizer), Block F (Kinetic framework), Block QUOTE (Verbatim statutory quote), Block C (Teachable diagram), Block F (The Replay done right), Block A (Payoff art), Block E (Mandatory legal disclaimer).
+   * EXACTLY **8 active structured segments** following Brand Kit V8.4 blocks: Block D (Avatar hook), Block A/B (Belief destabilizer / contrast), Block F (Kinetic framework Part 1), Block F (Kinetic framework Part 2), Block QUOTE (Verbatim statutory quote), Block C (Teachable diagram), Block F (The Replay done right), Block A (Payoff & Quiz hand-off). *(Legacy Block E legal disclaimer is permanently retired under Law #8 — zero disclaimers.)*
    * **Split-Attention Elimination Law:** On-screen headers capped at $\le 5$ words. Screen anchors the framework; audio carries the lesson.
 4. **BrainCert Assessment Quiz (2m):**
    * Exactly 4 calibrated questions: 2 Recall + 2 Application.
@@ -670,3 +694,96 @@ For full Occupational Certificates and Skills Programmes:
   ```
   * Multi-value options use PIPE (`|`) inside the cell (e.g. `Option A|Option B|Option C|Option D`).
   * Types: 1 (Fill in Blanks), 2 (Multiple Choice), 3 (Multiple True/False), 4 (Multiple Answers), 5 (True/False), 6 (Drag & Drop / Matching).
+
+---
+
+## 12. INTERACTIVE SCORM, SOFTWARE SIMULATION & CAMERA ZOOM SYSTEM (V8.4)
+
+All interactive SCORM 2004 (4th Edition) packages, software walkthroughs, and HyperFrames focus zooms follow three ratified flat patterns obeying Laws #1–#10 (zero drop shadows, Roboto typography, `#4682B4` / `#6DC082` / `#1E7E34` / `#D9534F` + semantic Amber Caution & Spotlight Slate tokens).
+
+### 12.1 Pattern 1 — Story Split-Stage (40% White Overlay + 64 kbps Gemini TTS)
+* **Desktop / Tablet (`>= 640px`):** Full-bleed `16:9` Pixar 3D scene (`20px` outer card) with a floating **~40% Pure White overlay panel** (`#FFFFFF`, `16px` radius, `2px solid #4682B4`, `12px` inset margin, `box-shadow: none`).
+  * **Side-Dock (`40/60`):** Mandatory for choice beats (speaker cue + dialogue + 3 stacked choices fit cleanly without scrolling).
+  * **Bottom-Dock (`40/60`):** Mandatory for `Sim_Intro` and `Debrief` narration beats.
+* **Mobile (`< 640px`):** Automatically reflows to **Zero-Crop Stacked** — full uncropped `16:9` scene on top + `-16px` rounded overlap lip into the Pure White panel below so zero faces are obscured.
+* **Law #10 60/40 Safe-Zone Rule:** Prompt Pixar 3D scenes with characters framed inside the **right 60% (or upper 60%) safe zone**, keeping the opposite 40% zone visually quiet behind the white panel.
+* **Audio Rules (Optional per course):** **`64 kbps` mono MP3** speech clips via Google Gemini 3.8 Flash TTS using each speaking character's SSOT voice (`Sim_Intro`, `Beats 1–4`, `Debrief`), unlocked by the initial Start tap. Always include a persistent `🔊 Voice: On/Off` HUD toggle + 1-tap `▶ Replay` button, keep overlay copy concise (`<= 45 words` per Mayer's Redundancy guardrail), and **never lock choices behind audio completion**.
+
+### 12.2 Pattern 2 — Guided Screen Coach (Software & Systems Training — Show / Try / Test)
+* **Visual Stack:** Clean `16:9` software screen capture (anonymised dummy data, WebP) + flat **Spotlight Slate** dimming mask (`rgba(20, 34, 48, 0.55)`) with a crisp cutout over the target control + **Pulsing Emerald Hotspot** (`3px #6DC082`, `>= 44×44px` generous Fitts's Law hit area) + **Rounded-Edge Rectangle Callout Bubble** (`14px` radius, `#FFFFFF` fill, `3px solid #4682B4` + `2px solid #FFFFFF` outer keyline, `box-shadow: none`, directional pointer arrow, Bold-Prefix action copy `<= 25 words`).
+* **Two Visual Tiers:**
+  * **Tier A (Stable Software — Excel, Outlook, Teams, POS, ERP, Zoho, BrainCert):** Real anonymised `1280×720` / `1920×1080` WebP screen captures.
+  * **Tier B (Fast-Moving AI / Cloud Tools — Gemini, ChatGPT, Claude, Copilot):** Durable Brand-styled UI wireframe SVGs (with optional real-screenshot override when a client wants their exact tenant shown).
+* **Progression Modes:** Action-based **Try It** (advances only when the learner taps/inputs on the target control, with a gentle Consequence-First nudge on wrong taps — never passive "Next-Next-Next") → optional hint-free **Test It** (with pull-up *"Need a Hint?"* drawer; `Complete/Incomplete` ONLY, zero `score.raw`).
+* **Mobile (`< 640px`):** Smooth CSS auto-zoom into the step's `focusRegion` so the button is thumb-sized, docking the rounded callout bubble cleanly beneath the zoomed viewport.
+* **BrainCert Static HTML Variant:** Annotated screen capture / wireframe with numbered Steel/Emerald badges + collapsible `<details>` step explanations below (zero JS, no SCORM slot used).
+
+### 12.3 Pattern 3 — Rapid Drill & Inspector Deck
+* **2-Way or 3-Way Quick Sort:** Rapid tap classification (including **Red / Amber / Green POPIA Shield** using accessible Amber Caution tokens `#FEF8E7` / `#D97706` / `#92400E`) with auto-recycle of missed cards until mastered.
+* **Spot-the-Issue Inspector:** Permission Audit, Safety Hazard, or Document Audit with `>= 48px` tappable rows + numbered pill list for `360px–390px` phones.
+* **Audio Rule:** Silent and snappy — zero voiceover on rapid-tap drills so momentum stays crisp.
+
+### 12.4 Unified Camera Focus & Zoom Grammar (HyperFrames `.mp4` + SCORM CSS)
+* **Channel Split:** **HyperFrames `.mp4`** (uploaded to BrainCert Content Library for QuantumKey DRM + adaptive HLS) owns **"Show Me"** video zooms. **SCORM 2004 CSS `transform: scale()`** owns interactive **"Try Me / Test Me"** zooms.
+* **When to Zoom:** Software UI demos, dense workplace documents (GRVs, payslips, permission screens), and mobile focus crops (`< 640px`). **Never** zoom talking-head Block D avatars, kinetic bullet lists (Block F), statutory quotes (Block QUOTE), or decorative "Ken Burns" drift.
+* **Max Zoom Caps:** `1920×1080` raster screen captures = **`2.0×` max**; `2560×1440` / `4K` captures and vector SVG/DOM wireframes = **`2.5×` max**.
+* **Speed, Easing & Sequencing:**
+  * Zoom-in / zoom-out speed: **`0.55s–0.75s`**, corporate easing `cubic-bezier(0.2, 0, 0, 1)` (GSAP `power2.inOut`) — zero elastic bounce.
+  * Opposite-corner transitions: Never whip-pan while zoomed in — zoom out to `1.0×` (`0.45s`), pause `0.3s`, then zoom into the next target.
+  * Minimum hold at peak zoom: **`2.0s–3.5s`** (full voice cue + `0.5s` settle buffer).
+  * **Settle-Before-Annotate Law:** Always finish the camera scale before revealing the Spotlight mask and Rounded Callout Bubble (`0.25s`).
+  * Budget: Max **2–3 focus zooms per 60 seconds**; always open and close at `1.0×` establishing context.
+
+### 12.5 SCORM 2004 Technical Guardrails & Multi-Platform Branching
+* **Package Standard:** **SCORM 2004 (4th Edition)** (`API_1484_11`, `cmi.completion_status` = `completed` / `incomplete` ONLY — zero `score.raw`).
+* **Size & Media Hygiene:** **`5 MB` bloat cap** (prevents accidental raw media bloat while keeping crisp `64 kbps` mono MP3 speech), **zero `.mp4` videos**, **zero raw `.wav` / unoptimized `.png` dumps**, **zero external CDN or Google Font `@import` calls**, and every bundled asset/MP3 registered inside `imsmanifest.xml`.
+* **Multi-Platform Branching (Vendor-Neutral + Learner Choice):**
+  * **BrainCert Native HTML Lectures (Zero JS):** Use HTML5 exclusive accordion groups (`<details name="ai-tool-chN">`) with **Google Gemini** set to `open` by default and **ChatGPT**, **Claude**, and **Microsoft Copilot** collapsed right below, paired with a 1-line cue (*"Gemini is open by default — only tap another tool if you use it at work"*). Tapping another tool automatically closes Gemini so learners read only 1 branch.
+  * **SCORM 2004 Simulator:** Persistent `$platform` state selected at launch (Gemini pre-selected, hides the other 3 tools throughout beats; compact HUD *"Switch Tool"* drawer lets learners swap anytime).
+
+### 12.6 Scoped Rule Amendments (Conscious V8.4 Trade-Offs)
+* **Law #1 & #2:** Spotlight Slate dimming is confined strictly to Pattern 2 and HyperFrames zoom demos — never on reading lessons, Word manuals, or A4 PDFs. Zero `box-shadow` everywhere.
+* **Law #5:** Amber Caution is locked strictly to semantic medium-risk / "Anonymise First" states (same restriction as Validation Red).
+
+---
+
+## 13. OMNICHANNEL VIDEO & AUDIO GENERATION GOVERNANCE (V8.4)
+
+> **Ratified 2026-12-26:** Consolidates HyperFrames theory videos, 3-variant promo videos, SCORM 2004 beat voiceovers, and the NotebookLM Immersive Audio Companion Playbook under one branch-neutral, Google Gemini-only audio standard.
+
+### 13.1 4-Channel Video & Audio Routing Matrix
+
+| Channel | Tool / Engine | Voice / Music Standard | Target Spec | Packaging & Branding |
+|---|---|---|---|---|
+| **HyperFrames Theory Video** | HyperFrames + GSAP | Gemini TTS Faculty Host + locked Mixkit `1489` (intro/exit) & `1491` (max 1–2 pivots); **zero BGM** | `1920×1080`, 8 active segments, calm `4–7s` beats | BrainCert Content Library (HLS/DRM); branch-neutral |
+| **Micro-Course Promo Videos** | Factory `npm run promo` + FFmpeg | Gemini 3.8 Flash TTS Faculty Host (**greeting-free**, `18–21s`) + calm `Sunshine Morning.mp3` ducked under speech | 3 MP4s: `20s` 16:9, `25s` 16:9, `25s` 9:16 | BrainCert teaser = branch-neutral; YouTube/Shorts = Learn:Blended branded |
+| **SCORM 2004 Beat Audio** | Factory `npm run sim:audio` + FFmpeg | Gemini 3.8 Flash TTS speaking cast (`Sim_Intro`/Debrief = Faculty Host); **Rapid Drills strictly silent** | `64 kbps` mono MP3 (`24 kHz`), non-blocking `Voice On/Off` + `Replay` | Inside SCORM 2004 ZIP (`< 5 MB` cap, zero MP4s); branch-neutral |
+| **NotebookLM Immersive Audio Companion** | NotebookLM Pro **`Immersive BETA` → `Custom`** + FFmpeg | **`NO MUSIC`** in NotebookLM (clean studio/call-in voices) + **`Sunshine Morning.mp3`** **ONLY** for intro/bumpers/outro | **`96 kbps` stereo MP3 (`44.1 kHz`)**, `20 min` default (`10 min` light) | Separate BrainCert Content Library upload (**never** inside SCORM ZIP); branch-neutral |
+
+### 13.2 Micro-Course Promo Video Master Spec
+* **3 Mandatory Outputs:** `<slug>-promo-braincert-20s.mp4` (`1920×1080`, 100% branch-neutral), `<slug>-promo-youtube-branded-25s.mp4` (`1920×1080`, branded), and `<slug>-promo-shorts-9x16-25s.mp4` (`1080×1920` vertical, branded).
+* **Greeting-Free Narration Rule:** Strip host self-introductions (*"Liam here."*, *"Nandi here."*, *"Lethabo here."*, *"Emma here."*) globally. Open straight on the workplace tension hook and concrete learner outcomes using Gemini 3.8 Flash TTS (`~18–21s`).
+* **Music Bed & Custom Cover:** Mix the calm cut of `Sunshine Morning.mp3` smoothly ducked underneath speech. Support optional custom cover art via `assets/promo-cover.jpg`.
+
+### 13.3 NotebookLM Immersive Audio Companion Playbook (Locked 2026-12-26)
+* **Required NotebookLM Controls:** ALWAYS select **`Immersive BETA` → `Custom`** *(never `Deep Dive` or `Brief`)*. Set `Language = English` (steer natural plain South African workplace English inside the prompt; `Afrikaans` only when requested). Default **`Length = 20 min`** for compliance/deep topics (`10 min` for light frontline skills).
+* **5 Approved Show Formats:**
+  * **A. *"The Shift Line"* Call-In Studio:** Anchor + practical coach fielding 2–3 realistic floor calls with subtle phone-line EQ *(Labour Law, Investigations, Conflict, Customer Service)*.
+  * **B. *"On the Floor"* Audio Tour:** Field chronicler walking a live shift and pausing at key traps with brief, ducked workplace transition cues *(Retail Service, OHSA Safety, Receiving, SOPs)*.
+  * **C. *"Two Sides of the Floor"* Studio Panel:** Balanced discussion honouring **both** employee rights AND real business/operational pressures *(BCEA, Performance, Peer-to-Supervisor, AI at Work)*.
+  * **D. *"Case File"* Investigative Report:** Step-by-step floor case walkthrough pausing at key decisions *(Misconduct, Ethics, Fraud, POPIA Breaches)*.
+  * **Hybrid (Recommended for Investigations & Complex Ops):** Call-in studio opening into a live floor walkthrough using the course's exact scenario cast.
+* **Cast Continuity Rule:** Always pass the **exact character names** from `blueprint.json` (approved 13-character SSOT V8.2.4 cast + reserved Faculty Host — zero retired names).
+* **Zero-Laws / Plain-English Rule (Compliance Audio):** Do **not** read out Act titles, section/clause numbers, or court case names. Teach hands-on floor steps and what evidence must prove (**procedural fairness** + **substantive fairness**) in everyday Grade 7–8 SA English (HTML lessons and the 1-page A4 PDF carry exact citations).
+* **Signature `Sunshine Morning.mp3` Bookends & Bumpers Rule:** Prompt NotebookLM with **`NO MUSIC at all`** and clean 2-second pauses between main chapters. Post-process via `ffmpeg` using `Sunshine Morning.mp3` **ONLY** for:
+  * **Intro:** `5–8s` (warm fade-in, smooth fade-down as the host opens)
+  * **Chapter Bumpers:** `2–3s` inserted at detected natural silent breaks (zero speech overlap)
+  * **Outro:** `6–10s` (smooth fade-up at close and clean resolve)
+  * **Zero background music under body speech** (keeps voices crisp on noisy taxi/commute earphones).
+* **Archive & Delivery Standard:** Archive the raw NotebookLM `.m4a`/`.wav` in `assets\_originals\`. Save final mixed **`96 kbps` stereo `.mp3` (`44.1 kHz`)** directly in `assets\<Clean_Title>.mp3` so `vault-mirror.ts` auto-mirrors it to `preview\audio\`. Never bundle the bonus MP3 inside the SCORM 2004 ZIP.
+
+### 13.4 Audio Loudness, File Hygiene & Branch-Neutrality Checklist
+* **Retired Audio Engines (STRICTLY BANNED):** Never use or reference Hume AI, HeyGen voices, Speechma, or Pipio. 100% Google Gemini TTS (plus NotebookLM Immersive Audio for optional bonus companions).
+* **Branch-Neutrality:** Zero `"Learn:Blended"`, `"learnblended.co.za"`, or `"Blending excellence"` inside HyperFrames theory videos, BrainCert 20s promos, SCORM beat audio, or NotebookLM Immersive Audio companions.
+* **No Legal Disclaimers (Law #8):** Zero spoken or on-screen legal disclaimers in any video or audio channel.
+* **Zero Clipped Peaks:** Keep raw peak levels below `-0.5 dB` and music ducked cleanly so speech remains unmistakably clear on phone speakers and cheap earphones.
