@@ -763,7 +763,7 @@ All interactive SCORM 2004 (4th Edition) packages, software walkthroughs, and Hy
 ### 13.2 Micro-Course Promo Video Master Spec
 * **3 Mandatory Outputs:** `<slug>-promo-braincert-20s.mp4` (`1920×1080`, 100% branch-neutral), `<slug>-promo-youtube-branded-25s.mp4` (`1920×1080`, branded), and `<slug>-promo-shorts-9x16-25s.mp4` (`1080×1920` vertical, branded).
 * **Greeting-Free Narration Rule:** Strip host self-introductions (*"Liam here."*, *"Nandi here."*, *"Lethabo here."*, *"Emma here."*) globally. Open straight on the workplace tension hook and concrete learner outcomes using Gemini 3.8 Flash TTS (`~18–21s`).
-* **Music Bed & Custom Cover:** Mix the calm cut of `Sunshine Morning.mp3` smoothly ducked underneath speech. Support optional custom cover art via `assets/promo-cover.jpg`.
+* **Music Bed & Custom Cover:** Mix the calm cut of `Sunshine Morning.mp3` smoothly ducked underneath speech. Auto-generate a `1:1` (`900×900`) Pixar 3D course-specific cover image (`assets/promo-cover.jpg`) featuring the exact course characters and title context (never a generic text placeholder; custom override supported).
 
 ### 13.3 NotebookLM Immersive Audio Companion Playbook (Locked 2026-12-26)
 * **Required NotebookLM Controls:** ALWAYS select **`Immersive BETA` → `Custom`** *(never `Deep Dive` or `Brief`)*. Set `Language = English` (steer natural plain South African workplace English inside the prompt; `Afrikaans` only when requested). Default **`Length = 20 min`** for compliance/deep topics (`10 min` for light frontline skills).
@@ -780,7 +780,7 @@ All interactive SCORM 2004 (4th Edition) packages, software walkthroughs, and Hy
   * **Chapter Bumpers:** `2–3s` inserted at detected natural silent breaks (zero speech overlap)
   * **Outro:** `6–10s` (smooth fade-up at close and clean resolve)
   * **Zero background music under body speech** (keeps voices crisp on noisy taxi/commute earphones).
-* **Archive & Delivery Standard:** Archive the raw NotebookLM `.m4a`/`.wav` in `assets\_originals\`. Save final mixed **`96 kbps` stereo `.mp3` (`44.1 kHz`)** directly in `assets\<Clean_Title>.mp3` so `vault-mirror.ts` auto-mirrors it to `preview\audio\`. Never bundle the bonus MP3 inside the SCORM 2004 ZIP.
+* **Archive & Delivery Standard:** Archive the raw NotebookLM `.m4a`/`.wav` in `assets\_originals\`. Save final mixed **`96 kbps` stereo `.mp3` (`44.1 kHz`)** directly in `assets\<Friendly Descriptive Episode Title>.mp3` so `vault-mirror.ts` auto-mirrors it to `preview\audio\` (pruning stale orphans). **NEVER use underscores (`_`) or raw AI/NotebookLM filenames** — always use an authentic, descriptive human episode title (e.g., `The Shift Line - Calmer Shifts, Stronger Teams.mp3`). Never bundle the bonus MP3 inside the SCORM 2004 ZIP.
 
 ### 13.4 Audio Loudness, File Hygiene & Branch-Neutrality Checklist
 * **Retired Audio Engines (STRICTLY BANNED):** Never use or reference Hume AI, HeyGen voices, Speechma, or Pipio. 100% Google Gemini TTS (plus NotebookLM Immersive Audio for optional bonus companions).
